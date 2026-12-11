@@ -5,6 +5,14 @@
 **Guidance, navigation and control engineer.** I build aerial robots that know where they are
 when GPS can't tell them. Next, I'm taking that autonomy to spacecraft, far from Earth.
 
+> Every vehicle I have built had to answer one question without GPS: **where am I?** My teams and I answered it with ultra-wideband beacons beside an A320, with LiDAR mapping inside a hangar, and with motion capture in a French lab. Next, I'm answering it for spacecraft, [starting with a lunar landing](https://github.com/MarioJCervantes/lunar-terrain-relative-navigation).
+
+<table><tr>
+<td><img src="https://raw.githubusercontent.com/AirDX/dx1-uwb-indoor-navigation-FRA/main/docs/media/dx1_flight.gif" height="230" alt="DX1 hexarotor flying indoors"></td>
+<td><img src="https://raw.githubusercontent.com/MarioJCervantes/tilted-hexarotor-simscape/main/docs/media/hexarotor_simscape.gif" height="230" alt="Tilted hexarotor Simscape model"></td>
+<td><img src="https://raw.githubusercontent.com/AirDX/airdx-autonomous-inspection/main/docs/gallery/rviz_inspection_pointcloud.jpg" height="230" alt="LiDAR point cloud of an aircraft during inspection"></td>
+</tr></table>
+
 ### What I work on
 
 - **GPS-denied navigation:** UWB multilateration, LiDAR–inertial odometry, sensor fusion into the ArduPilot EKF3
@@ -15,6 +23,7 @@ when GPS can't tell them. Next, I'm taking that autonomy to spacecraft, far from
 
 | Repository | What it shows |
 |---|---|
+| [**lunar-terrain-relative-navigation**](https://github.com/MarioJCervantes/lunar-terrain-relative-navigation) | Spacecraft GNC study: EKF lunar landing navigation with crater matching. Lands within 12 m (3σ) vs 1.25 km without; 500-run Monte Carlo with filter-consistency (NEES) check. C++17/Eigen, tested in CI. |
 | [**gnc-portfolio**](https://github.com/MarioJCervantes/gnc-portfolio) | MATLAB and C++ that reproduce every model in my test reports: UWB navigation, a fully actuated hexarotor with adaptive sliding mode control, trajectory scoring against Vicon, a swarm frame and a 6-DOF underwater vehicle. 21 automated checks. |
 | [**dx1-uwb-indoor-navigation**](https://github.com/AirDX/dx1-uwb-indoor-navigation-FRA) | The DX1 hexarotor I designed and built: UWB indoor positioning turned into GPS for ArduPilot so it flies without satellites, and a time-of-flight-guided camera gimbal that logs every inspection photo with its position. Teensy 4.1/4.0, MAVLink, flight-tested in France. |
 | [**airdx-autonomous-inspection**](https://github.com/AirDX/airdx-autonomous-inspection) | The software of my company's aircraft-inspection drone: ROS waypoint guidance and PX4/ArduPilot offboard control in Gazebo, LiDAR mapping, YOLO perception, and a three.js dashboard that places every inspection photo on the aircraft. Built with the engineers I hired at AIRDX. |
