@@ -16,7 +16,8 @@ when GPS can't tell them. Next, I'm taking that autonomy to spacecraft, far from
 | Repository | What it shows |
 |---|---|
 | [**gnc-portfolio**](https://github.com/MarioJCervantes/gnc-portfolio) | MATLAB and C++ that reproduce every model in my test reports: UWB navigation, a fully actuated hexarotor with adaptive sliding mode control, trajectory scoring against Vicon, a swarm frame and a 6-DOF underwater vehicle. 21 automated checks. |
-| [**ROS_Inspection**](https://github.com/MarioJCervantes/ROS_Inspection) | Team project at Daereo (now AIRDX): autonomous drone path following around an MD-80 airliner in Gazebo with MAVROS offboard control. Project lead and co-developer. |
+| [**airdx-autonomous-inspection**](https://github.com/AirDX/airdx-autonomous-inspection) | The software of my company's aircraft-inspection drone: ROS waypoint guidance and PX4/ArduPilot offboard control in Gazebo, LiDAR mapping, YOLO perception, and a three.js dashboard that places every inspection photo on the aircraft. Built with the engineers I hired at AIRDX. |
+| **Smart deposit box** *(private, security-sensitive)* | Embedded product I conceived and funded: STM32F769 with FreeRTOS, a TouchGFX touch interface, fingerprint authentication and Wi-Fi. Firmware by José Varela. |
 
 ### Vehicles behind the code
 
