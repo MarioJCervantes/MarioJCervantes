@@ -16,6 +16,7 @@ when GPS can't tell them. Next, I'm taking that autonomy to spacecraft, far from
 | Repository | What it shows |
 |---|---|
 | [**gnc-portfolio**](https://github.com/MarioJCervantes/gnc-portfolio) | MATLAB and C++ that reproduce every model in my test reports: UWB navigation, a fully actuated hexarotor with adaptive sliding mode control, trajectory scoring against Vicon, a swarm frame and a 6-DOF underwater vehicle. 21 automated checks. |
+| [**ROS_Inspection**](https://github.com/MarioJCervantes/ROS_Inspection) | Team project at Daereo (now AIRDX): autonomous drone path following around an MD-80 airliner in Gazebo with MAVROS offboard control. Project lead and co-developer. |
 
 ### Vehicles behind the code
 
