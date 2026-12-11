@@ -1,0 +1,41 @@
+<img src="banner.jpg" alt="The DX1 hexarotor in an aircraft hangar, blending into the Moon with Earth beyond it" width="100%">
+
+# Mario J. Cervantes
+
+**Guidance, navigation and control engineer.** I build aerial robots that know where they are
+when GPS can't tell them. Next, I'm taking that autonomy to spacecraft, far from Earth.
+
+### What I work on
+
+- **GPS-denied navigation:** UWB multilateration, LiDAR–inertial odometry, sensor fusion into the ArduPilot EKF3
+- **Flight control:** Newton–Euler modeling, adaptive sliding mode control, fully actuated multirotors
+- **Validation:** Vicon and OptiTrack ground truth, software- and hardware-in-the-loop testing
+
+### Featured
+
+| Repository | What it shows |
+|---|---|
+| [**gnc-portfolio**](https://github.com/MarioJCervantes/gnc-portfolio) | MATLAB and C++ that reproduce every model in my test reports: UWB navigation, a fully actuated hexarotor with adaptive sliding mode control, trajectory scoring against Vicon, a swarm frame and a 6-DOF underwater vehicle. 21 automated checks. |
+
+### Vehicles behind the code
+
+| Vehicle | Where | Problem |
+|---|---|---|
+| DX1 hexarotor | AIRDX, VivaAerobus A320 hangar | Navigating beside a fuselage with UWB instead of GPS |
+| Tilted-motor hexarotor | CNRS Heudiasyc, France | Rejecting disturbances without tilting the body |
+| DX1-mini | Tec de Monterrey | LiDAR–inertial navigation scored against Vicon |
+| 24-drone swarm, Stage 1 | VantTec | One shared frame and layered safety for many vehicles |
+| Underwater vehicle | VantTec, RoboSub 2026 | 6-DOF model and adaptive control |
+
+### Toolbox
+
+C/C++, Python, MATLAB/Simulink, ROS 2, MAVROS, ArduPilot, Eigen, Gazebo,
+Jetson Orin Nano, Pixhawk 6C, Cube Orange, Teensy 4.x
+
+### Background
+
+Co-founder and CEO of AIRDX Technologies, autonomous drones for aircraft inspection. Research at
+CNRS Heudiasyc (France), Hanyang University (Korea) and Purdue University. Twenty years in industry
+with GE, Halliburton, Schlumberger, Dematic and Philip Morris International.
+
+📫 mxcervantes7@gmail.com
