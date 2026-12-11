@@ -35,8 +35,9 @@ Jetson Orin Nano, Pixhawk 6C, Cube Orange, Teensy 4.x
 
 ### Background
 
-Co-founder and CEO of AIRDX Technologies, autonomous drones for aircraft inspection. Research at
-CNRS Heudiasyc (France), Hanyang University (Korea) and Purdue University. Twenty years in industry
-with GE, Halliburton, Schlumberger, Dematic and Philip Morris International.
+- **Founder:** co-founder and CEO of [AIRDX Technologies](https://github.com/AirDX), autonomous drones for aircraft inspection. Premio Tecnos Nuevo León 4.0 (2024 edition); featured on *Shark Tank México*, Season 8.
+- **Research:** implemented and flight-validated an adaptive sliding mode controller on a tilted-motor hexarotor at CNRS Heudiasyc (France); co-author, ISARC 2025, Purdue University, with our project image chosen as the proceedings cover; research at Hanyang University (Korea).
+- **Industry:** two decades of engineering with GE, Halliburton, Schlumberger, Dematic and Philip Morris International, across the US, Mexico, Latin America, Europe and Asia.
+- **Next:** spacecraft guidance, navigation and control.
 
 📫 mxcervantes7@gmail.com
