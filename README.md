@@ -3,7 +3,7 @@
 # Mario J. Cervantes
 
 **Guidance, navigation and control engineer.** I build aerial robots that know where they are
-when GPS can't tell them. Next, I'm taking that autonomy to spacecraft, far from Earth.
+when GPS can't tell them.
 
 > Every vehicle I have built had to answer one question without GPS: **where am I?** My teams and I answered it with ultra-wideband beacons beside an A320, with LiDAR mapping inside a hangar, and with motion capture in a French lab. Next, I'm answering it for spacecraft, [starting with a lunar landing](https://github.com/MarioJCervantes/lunar-terrain-relative-navigation).
 
